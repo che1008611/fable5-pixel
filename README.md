@@ -32,6 +32,9 @@ python -m http.server 8080
 - `out/`：合成产物。
 - `node_modules/`：依赖。
 
+## 📥 成片下载
+
+成片已发布到 [Release v1.0.0](https://github.com/che1008611/fable5-pixel/releases/tag/v1.0.0)。
 ## 许可证
 
 代码与文档采用 MIT License，见 `LICENSE`。参考片与原始素材版权归原作者。
