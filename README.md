@@ -1,6 +1,10 @@
 # Fable 5 快切像素复刻
 
-<img src="examples/readme-preview.webp" alt="拼贴快切像素风格帧" width="100%">
+<p align="center">
+  <img src="screenshots/01-frame.jpg" width="32%" alt="快切像素序列帧 1">
+  <img src="screenshots/02-frame.jpg" width="32%" alt="快切像素序列帧 2">
+  <img src="screenshots/03-frame.jpg" width="32%" alt="快切像素序列帧 3">
+</p>
 
 参考「Claude Fable 5 发布」演示片的拼贴快切像素风格，复刻一段快切像素动画。
 
