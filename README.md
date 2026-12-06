@@ -1,6 +1,10 @@
 # Fable 5 快切像素复刻
 
-<img src="examples/readme-preview.webp" alt="拼贴快切像素风格帧" width="100%">
+<p align="center">
+  <img src="screenshots/01-frame.jpg" width="32%" alt="快切像素序列帧 1">
+  <img src="screenshots/02-frame.jpg" width="32%" alt="快切像素序列帧 2">
+  <img src="screenshots/03-frame.jpg" width="32%" alt="快切像素序列帧 3">
+</p>
 
 参考「Claude Fable 5 发布」演示片的拼贴快切像素风格，复刻一段快切像素动画。
 
@@ -28,6 +32,9 @@ python -m http.server 8080
 - `out/`：合成产物。
 - `node_modules/`：依赖。
 
+## 📥 成片下载
+
+成片已发布到 [Release v1.0.0](https://github.com/che1008611/fable5-pixel/releases/tag/v1.0.0)。
 ## 许可证
 
 代码与文档采用 MIT License，见 `LICENSE`。参考片与原始素材版权归原作者。
